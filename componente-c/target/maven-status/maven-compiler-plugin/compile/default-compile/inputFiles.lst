@@ -1,4 +1,12 @@
 C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\App.java
 C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\CalculosService.java
 C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\CodigoService.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\config\RestClientConfig.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\controller\DashboardController.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\dto\CreateFacturaRequest.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\dto\FacturaDto.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\dto\ProveedorDto.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\dto\ResumenDTO.java
 C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\Producto.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\service\ComponenteAClient.java
+C:\Users\ortiz\Documents\UMG\CICLO 8\DESARROLLO WEB\logistica-examen-final\componente-c\src\main\java\com\logistica\comun\service\ComponenteBClient.java

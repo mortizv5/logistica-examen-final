@@ -1,3 +1,11 @@
 com\logistica\comun\Producto.class
-com\logistica\comun\App.class
+com\logistica\comun\dto\ProveedorDto.class
+com\logistica\comun\service\ComponenteBClient.class
+com\logistica\comun\controller\DashboardController.class
+com\logistica\comun\dto\CreateFacturaRequest.class
+com\logistica\comun\dto\FacturaDto.class
+com\logistica\componente_c\config\RestClientConfig.class
 com\logistica\comun\CalculosService.class
+com\logistica\comun\CodigoService.class
+com\logistica\comun\dto\ResumenDTO.class
+com\logistica\comun\App.class
